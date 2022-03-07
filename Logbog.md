@@ -18,13 +18,9 @@
 
 # Week 9 - 4. March
 
-**Place:**
+**Place:** building 158f
 
- building 158f
-
-**Point in time:** 
-
-10:00 - 12:00
+**Point in time:** 10:00 - 12:00
 
 **Presence:** Jakub, Oguz, Simon. 
 
