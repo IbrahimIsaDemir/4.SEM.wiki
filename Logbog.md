@@ -1,4 +1,4 @@
-# Week 9 - 4. Mars
+# Week 10 - 7. Mars
 
 **Place:**
 
@@ -60,7 +60,7 @@ Complete with project proposal .
 
 **Place:** building 44 ø22-604-1 Studiezone 5
 
-**Point in time:** 10:00 - 12:00
+**Point in time:** 10:00 - 13:00
 
 **Presence:** Ibrahim, Jakub, Cuheyman, Oguz. 
 
