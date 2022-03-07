@@ -2,6 +2,33 @@
 
 **Place:**
 
+online on Discord
+
+**Point in time:** 
+
+10:00 - 12:00
+
+**Presence:**
+
+  Jakub, Oguz, Simon, Ibrahim. 
+
+**What was made?:** 
+
+The group have completed  with  project proposal.
+
+**Until next time:** 
+
+
+**Next time:** 
+
+
+******
+
+********************
+# Week 9 - 4. Mars
+
+**Place:**
+
  building 158f
 
 **Point in time:** 
@@ -18,7 +45,7 @@ The group have met with supervisor and after that started  with  project proposa
 
 **Until next time:** 
 
-If needed to, read about the project description again do that and then prepare some questions for the supervisor
+If needed to, read about the project description again.
 
 **Next time:** 
 
