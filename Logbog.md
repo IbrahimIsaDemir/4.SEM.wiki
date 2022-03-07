@@ -1,31 +1,22 @@
-# Week 10 - 7. Mars
+# Week 10 - 7. March
 
-**Place:**
+**Place:** Discord
 
-online on Discord
+**Point in time:** 10:00 - 11:30
 
-**Point in time:** 
+**Presence:** Jakub, Oguz, Simon, Ibrahim. 
 
-10:00 - 12:00
+**What was made?:** The group continued to work on the project proposal.
 
-**Presence:**
+**Until next time:** Read the project description and find functional requirements.
 
-  Jakub, Oguz, Simon, Ibrahim. 
-
-**What was made?:** 
-
-The group have completed  with  project proposal.
-
-**Until next time:** 
-
-
-**Next time:** 
+**Next time:** Continued work on project proposal.
 
 
 ******
 
-********************
-# Week 9 - 4. Mars
+
+# Week 9 - 4. March
 
 **Place:**
 
@@ -35,25 +26,16 @@ The group have completed  with  project proposal.
 
 10:00 - 12:00
 
-**Presence:**
+**Presence:** Jakub, Oguz, Simon. 
 
-  Jakub, Oguz, Simon. 
+**What was made?:** The group have met with supervisor and after that started  with  project proposal.
 
-**What was made?:** 
+**Until next time:** If needed to, read about the project description again.
 
-The group have met with supervisor and after that started  with  project proposal.
+**Next time:** Complete with project proposal.
 
-**Until next time:** 
-
-If needed to, read about the project description again.
-
-**Next time:** 
-
-Complete with project proposal .
 
 ******
-
-********************
 
 
 # Week 9 - 28. February
