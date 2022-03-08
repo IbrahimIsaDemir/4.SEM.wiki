@@ -1,3 +1,38 @@
+
+
+
+# Week 10 - 8. March
+
+**Place:** Discord
+
+**Point in time:** 12:00 - 14:00
+
+**Presence:** Jakub, Oguz, Simon, Ibrahim and Cuheyman. 
+
+**What was made?:** The group continued to work on the project proposal.
+
+**Until next time:** Read the project proposal for any errors.
+
+**Next time:** Read the project proposal.
+
+
+******
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Week 10 - 7. March
 
 **Place:** Discord
