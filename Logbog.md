@@ -1,4 +1,19 @@
+# Week 10 - 11. March
 
+**Place:** Zoom
+
+**Point in time:** 9:45 - 10:30
+
+**Presence:** Jakub, Oguz, Simon, Ibrahim and Cuheyman. 
+
+**What was made?:** The group met before to discuss what was needed to talk about with the supervisor. Then at 10 th egroup met with the supervisor at 10 with just a few quick questions.  After the  meeting the group talked about what the plan was for next week.
+
+**Until next time:** Read the project proposal draft from group 1 and maybe read about some of the protocols.
+
+**Next time:** Give feedback on the project proposal draft from group 1.
+
+
+******
 
 
 # Week 10 - 8. March
@@ -17,21 +32,6 @@
 
 
 ******
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # Week 10 - 7. March
 
