@@ -1,3 +1,38 @@
+# Week 11 - 18. March
+
+**Place:** Discord
+
+**Point in time:** 10:00 - 10:30
+
+**Presence:** Oguz, Simon and Ibrahim. 
+
+**What was made?:** Finalized the feedback.
+
+**Until next time:** Read through feedback given to our project proposal.
+
+**Next time:** Work on project proposal.
+
+
+******
+
+
+# Week 11 - 15. March
+
+**Place:** Discord
+
+**Point in time:** 12:00 - 14:00
+
+**Presence:** Jakub, Oguz, Simon, Ibrahim and Cuheyman. 
+
+**What was made?:** Feedback on the project proposal was given.
+
+**Until next time:** Read through the project proposal, to see if there is anything else that can be added.
+
+**Next time:** Finalize the feedback.
+
+
+******
+
 # Week 10 - 11. March
 
 **Place:** Zoom
