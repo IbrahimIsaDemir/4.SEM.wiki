@@ -1,3 +1,21 @@
+# Week 12 - 22. March
+
+**Place:** Discord
+
+**Point in time:** 12 - 14:15
+
+**Presence:** Oguz, Simon, Ibrahim, Cuheyman and Jakub 
+
+**What was made?:** we edited our own project proposal document.
+
+**Until next time:** Read the different protocols.
+
+**Next time:** Mødes 10:00 istedet for 9:00 da mødet med Parisa blev rykket.
+
+
+******
+
+
 # Week 11 - 18. March
 
 **Place:** Discord
