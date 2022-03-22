@@ -32,6 +32,22 @@
 
 
 ******
+# Week 11 - 14. March
+
+**Place:** Discord
+
+**Point in time:** 12:00 - 14:00
+
+**Presence:** Jakub, Oguz, Simon, Ibrahim and Cuheyman. 
+
+**What was made?:** Feedback on the project proposal was given.
+
+**Until next time:**.
+
+**Next time:** Read the feedback and see if we can add anyting.
+
+
+******
 
 # Week 10 - 11. March
 
