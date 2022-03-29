@@ -1,3 +1,21 @@
+# Week 12 - 25. March
+
+**Place:** på SDU
+
+**Point in time:** 10 - 14:00
+
+**Presence:** Oguz, Simon, Ibrahim, Cuheyman and Jakub 
+
+**What was made?:** we edited our own project proposal document(special with requirments).
+
+**Until next time:** is there anything, can add in relation to project proposal.??
+
+**Next time:** Mødes 12:00.
+
+
+******
+********************
+
 # Week 12 - 22. March
 
 **Place:** Discord
