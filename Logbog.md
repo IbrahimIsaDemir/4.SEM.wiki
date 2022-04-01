@@ -1,8 +1,27 @@
+# Week 13 - 1. April
+
+**Place:** Ø4-616B-2
+
+**Point in time:** 10:00 - 12:40
+
+**Presence:** Oguz, Simon, Cuheyman and Jakub.
+
+**What was made?:** State machine diagrams have been made of the AGV, assembly station and warehouse.
+
+**Until next time:** Cuheyman make the diagrams.
+
+**Next time:** Meeting Tuesday 12:00 on Discord.
+
+
+******
+
+
+
 # Week 12 - 25. March
 
 **Place:** på SDU
 
-**Point in time:** 10 - 14:00
+**Point in time:** 10:00 - 14:00
 
 **Presence:** Oguz, Simon, Ibrahim, Cuheyman and Jakub 
 
@@ -14,13 +33,13 @@
 
 
 ******
-********************
+
 
 # Week 12 - 22. March
 
 **Place:** Discord
 
-**Point in time:** 12 - 14:15
+**Point in time:** 12:00 - 14:15
 
 **Presence:** Oguz, Simon, Ibrahim, Cuheyman and Jakub 
 
