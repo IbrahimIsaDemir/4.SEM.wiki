@@ -1,3 +1,21 @@
+# Week 14 - 8. April
+
+**Place:** Ø27-601A-2
+
+**Point in time:** 11:30 - 12:25
+
+**Presence:** Oguz, Simon, Cuheyman, ibrahim and Jakub. Cuheyman, Simon and ibrahim came around 20 minutes later than appointed time. 
+
+**What was made?:** The group went through the simulation of the system, and worked with setting the docker up.
+
+**Until next time:** None
+
+**Next time:** Meeting next Tuesday 12:00 on Discord after holidaybreak.
+
+
+******
+
+
 # Week 13 - 1. April
 
 **Place:** Ø4-616B-2
