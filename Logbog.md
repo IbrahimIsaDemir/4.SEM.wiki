@@ -6,7 +6,7 @@
 
 **Presence:** Oguz, Simon, Cuheyman, ibrahim and Jakub. Cuheyman, Simon and ibrahim came around 20 minutes later than appointed time. 
 
-**What was made?:** The group went through the simulation of the system, and worked with setting the docker up.
+**What was made?:** The group went through the simulation of the system, and worked with setting docker up.
 
 **Until next time:** None
 
