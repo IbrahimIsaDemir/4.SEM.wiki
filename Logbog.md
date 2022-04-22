@@ -1,3 +1,21 @@
+# Week 14 - 22. April
+
+**Place:** Ø27-601A-2
+
+**Point in time:** 12:30-13
+
+**Presence:** Oguz, Simon, Cuheyman, ibrahim and Jakub. Cuheyman. 
+
+**What was made?:** The group met online to talk about what to do next in the project. The group decided to work in C# and talked about how to proceed further with the project.
+
+**Until next time:** 
+
+**Next time:** Meeting next Friday 10:00 on SDU.
+
+
+******
+
+
 # Week 14 - 8. April
 
 **Place:** Ø27-601A-2
