@@ -1,6 +1,6 @@
-# Week 16 - 22. April
+# Week 16 - 19. April
 
-**Place:** Ø27-601A-2
+**Place:** Discord
 
 **Point in time:** 12:30-13
 
