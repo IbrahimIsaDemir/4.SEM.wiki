@@ -1,3 +1,19 @@
+# Week 16 - 22. April
+
+**Place:** Ø4-616b-2
+
+**Point in time:** 10 - 14:00
+
+**Presence:** Oguz, Simon, ibrahim and Jakub. (Cuheyman was ill) 
+
+**What was made?:** The group tried and implemter som of code, we have divided up to three groups which: (Uguz will work with warehouse, Jakub & Cuheyman will work with Assembly station and Simon & Ibrahim will work with AVG)
+
+**Until next time:** We will complete with implementing of code 
+
+**Next time:** Meeting next Monday 10:00 at SDU.
+
+
+******
 # Week 16 - 19. April
 
 **Place:** Discord
