@@ -6,7 +6,7 @@
 
 **Presence:** Oguz, Simon, ibrahim and Jakub. (Cuheyman was ill) 
 
-**What was made?:** The group tried and implemter som of code, we have divided up to three groups which: (Uguz will work with warehouse, Jakub & Cuheyman will work with Assembly station and Simon & Ibrahim will work with AVG)
+**What was made?:** The group tried and implemented som of code.But we have divided up to three groups which: (Uguz will work with warehouse, Jakub & Cuheyman will work with Assembly station and Simon & Ibrahim will work with AVG)
 
 **Until next time:** We will complete with implementing of code 
 
