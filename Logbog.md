@@ -2,7 +2,7 @@
 
 **Place:** Ø4-616b-2
 
-**Point in time:** 10 - 14:00
+**Point in time:** 10:00 - 14:00
 
 **Presence:** Oguz, Simon, ibrahim and Jakub. (Cuheyman was ill) 
 
@@ -10,7 +10,7 @@
 
 **Until next time:** We will complete with implementing of code 
 
-**Next time:** Meeting next Monday 10:00 at SDU.
+**Next time:** Meeting next on Monday 04/ 15/2022  10:00 at SDU.
 
 
 ******
