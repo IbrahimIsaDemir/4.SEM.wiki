@@ -1,3 +1,20 @@
+# Week 16 - 25. April
+
+**Place:** Ø32-602a-2
+
+**Point in time:** 10:00 - 12:00
+
+**Presence:** Oguz, Simon, Cuheyman and Jakub. (Ibrahim was ill) 
+
+**What was made?:** The group continued the work with the code
+
+**Until next time:** 
+
+**Next time:** 
+
+
+******
+
 # Week 16 - 22. April
 
 **Place:** Ø4-616b-2
@@ -6,7 +23,7 @@
 
 **Presence:** Oguz, Simon, ibrahim and Jakub. (Cuheyman was ill) 
 
-**What was made?:** The group tried and implemented som of code.But we have divided up to three groups which: (Uguz will work with warehouse, Jakub & Cuheyman will work with Assembly station and Simon & Ibrahim will work with AVG)
+**What was made?:** The group tried and implemented som of code.But we have divided up to three groups which: (Oguz will work with warehouse, Jakub & Cuheyman will work with Assembly station and Simon & Ibrahim will work with AVG)
 
 **Until next time:** We will complete with implementing of code 
 
