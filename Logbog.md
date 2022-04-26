@@ -1,4 +1,4 @@
-# Week 16 - 25. April
+# Week 17 - 25. April
 
 **Place:** Ø32-602a-2
 
