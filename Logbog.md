@@ -1,3 +1,20 @@
+# Week 17 - 29. April
+
+**Place:** Discord
+
+**Point in time:** 10:00 - 14:15
+
+**Presence:** Oguz, Simon, Cuheyman, Jakub And Ibrahim. 
+
+**What was made?:** The group continued the work with the code and the report.
+
+**Until next time:** 
+
+**Next time:** 
+
+
+******
+
 # Week 17 - 25. April
 
 **Place:** Ø32-602a-2
@@ -11,7 +28,6 @@
 **Until next time:** 
 
 **Next time:** 
-
 
 ******
 
