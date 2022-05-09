@@ -1,3 +1,21 @@
+# Week 18 - 6. May
+
+**Place:** TEK Ø4-616B-2
+
+**Point in time:** 09:00 - 13:00
+
+**Presence:** Oguz, Simon, Cuheyman, Jakub And Ibrahim.
+
+**What was made?:** We had supervisor meeting, talked about the exam. The group continued to work with the code and the report.
+
+**Until next time:** 
+
+**Next time:** 
+
+
+******
+
+
 # Week 17 - 29. April
 
 **Place:** Discord
