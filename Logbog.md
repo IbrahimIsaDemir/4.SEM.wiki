@@ -1,3 +1,20 @@
+# Week 18 - 9. May
+
+**Place:** Ø30-609a-3
+
+**Point in time:** 10:00 - 12:00
+
+**Presence:** Oguz, Simon, Jakub,
+
+**What was made?:** The group continued to work with the code and the report.
+
+**Until next time:** 
+
+**Next time:** Tuesday 10, on Discord
+
+
+******
+
 # Week 18 - 6. May
 
 **Place:** TEK Ø4-616B-2
