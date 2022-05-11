@@ -1,3 +1,20 @@
+# Week 18 - 10. May
+
+**Place:** Ø30-609a-3
+
+**Point in time:** 10:00 - 14:00
+
+**Presence:** Oguz, Simon, Jakub, Cuheyman, Ibrahim
+
+**What was made?:** The group continued to work with the code and the report.
+
+**Until next time:** 
+
+**Next time:**
+
+
+******
+
 # Week 18 - 9. May
 
 **Place:** Ø30-609a-3
