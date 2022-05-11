@@ -1,6 +1,6 @@
 # Week 18 - 10. May
 
-**Place:** Ø30-609a-3
+**Place:** Discord
 
 **Point in time:** 10:00 - 14:00
 
