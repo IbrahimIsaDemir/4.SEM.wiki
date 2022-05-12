@@ -10,7 +10,7 @@
 
 **Until next time:** Jakub will write about domain mode, Simon will write about analysis class diagram and sequence diagram, perhaps work on the state machine diagram and Oguz will write about problem analysis and reqirement specification
 
-**Next time:**
+**Next time:** The group meets on discord at 10:00 May 16.
 
 
 ******
