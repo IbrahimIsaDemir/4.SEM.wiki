@@ -1,4 +1,4 @@
-# Week 18 - 12. May
+# Week 19 - 12. May
 
 **Place:** Discord
 
@@ -8,14 +8,14 @@
 
 **What was made?:** The group continued to work with the code and the report.
 
-**Until next time:** Jakub will write about domain mode, Simon will write about analysis class diagram and sequence diagram, perhaps work on the state machine diagram and Oguz will write about problem analysis and reqirement specification
+**Until next time:** Jakub will write about domain mode, Simon will write about analysis class diagram and sequence diagram, perhaps work on the state machine diagram and Oguz will write about problem analysis and requirement specification
 
 **Next time:** The group meets on discord at 10:00 May 16.
 
 
 ******
 
-# Week 18 - 11. May
+# Week 19 - 11. May
 
 **Place:** Discord
 
@@ -32,7 +32,7 @@
 
 ******
 
-# Week 18 - 10. May
+# Week 19 - 10. May
 
 **Place:** Discord
 
@@ -49,7 +49,7 @@
 
 ******
 
-# Week 18 - 9. May
+# Week 19 - 9. May
 
 **Place:** Ø30-609a-3
 
