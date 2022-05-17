@@ -1,3 +1,20 @@
+# Week 20 - 17. May
+
+**Place:** Discord
+
+**Point in time:** 11:00 - 14:30
+
+**Presence:** Oguz, Simon, Jakub, Cuheyman, Ibrahim
+
+**What was made?:** The group continued to work with the code and the report.
+
+**Until next time:**
+
+**Next time:** The group meets on Ø4-616A-2 at 10 May 18.
+
+
+******
+
 # Week 20 - 16. May
 
 **Place:** Discord
@@ -10,7 +27,7 @@
 
 **Until next time:** Jakub will write about domain mode, Simon will write about analysis class diagram and state machine diagram and Oguz will write requirement specification.
 
-**Next time:** The group meets on X at Y May 17. (Place and time to be determined on Messenger)
+**Next time:** The group meets on Discord.
 
 
 ******
