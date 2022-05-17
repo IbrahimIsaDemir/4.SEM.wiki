@@ -10,7 +10,7 @@
 
 **Until next time:**
 
-**Next time:** The group meets on Ø4-616A-2 at 10 May 18.
+**Next time:** The group meets on Ø4-616A-2 at 10:00 May 18.
 
 
 ******
