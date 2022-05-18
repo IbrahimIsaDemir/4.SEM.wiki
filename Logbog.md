@@ -1,6 +1,6 @@
 # Week 20 - 18. May
 
-**Place:** Discord
+**Place:** Ø4-616A-2
 
 **Point in time:** 10:00 - 14:00
 
