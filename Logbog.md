@@ -1,3 +1,21 @@
+# Week 20 - 18. May
+
+**Place:** Discord
+
+**Point in time:** 10:00 - 14:00
+
+**Presence:** Oguz, Simon, Jakub, Cuheyman, Ibrahim
+
+**What was made?:** The group continued to work with the code and the report.
+
+**Until next time:** Work on Report and Code.
+
+**Next time:** The group meets on discord.
+
+
+******
+
+
 # Week 20 - 17. May
 
 **Place:** Discord
