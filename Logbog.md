@@ -1,3 +1,91 @@
+# Week 21 - 25. May
+
+**Place:** Ø4-700C-2
+
+**Point in time:** 10:00 - 14:00
+
+**Presence:** Oguz, Simon, Jakub, Cuheyman
+
+**What was made?:** The group continued to work with the code and the report. Finished code.
+
+**Until next time:** 
+
+**Next time:** 
+
+
+******
+
+
+# Week 21 - 24. May
+
+**Place:** Discord
+
+**Point in time:** 10:00 - 14:00
+
+**Presence:** Oguz, Simon, Jakub, Cuheyman, Ibrahim
+
+**What was made?:** The group continued to work with the code and the report. 
+
+**Until next time:** 
+
+**Next time:** 
+
+
+******
+
+# Week 21 - 23. May
+
+**Place:** Discord
+
+**Point in time:** 10:00 - 14:00
+
+**Presence:** Oguz, Simon, Jakub, Cuheyman, Ibrahim
+
+**What was made?:** The group continued to work with the code and the report. 
+
+**Until next time:** 
+
+**Next time:** 
+
+
+******
+
+
+# Week 20 - 20. May
+
+**Place:** Discord
+
+**Point in time:** 10:00 - 12:00
+
+**Presence:** Oguz, Simon, Jakub, Cuheyman, Ibrahim
+
+**What was made?:** The group continued to work with the code and the report. The group delegated work to each other to work until next time.
+
+**Until next time:** 
+
+**Next time:** 
+
+
+******
+
+# Week 20 - 19. May
+
+**Place:** Discord
+
+**Point in time:** 10:00 - 14:00
+
+**Presence:** Oguz, Simon, Jakub, Cuheyman, Ibrahim
+
+**What was made?:** The group continued to work with the code and the report. The group delegated work to each other to work until next time.
+
+**Until next time:** 
+
+**Next time:** 
+
+
+******
+
+
 # Week 20 - 18. May
 
 **Place:** Ø4-616A-2
