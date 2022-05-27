@@ -1,3 +1,19 @@
+# Week 21 - 26. May
+
+**Place:** Discord
+**Point in time:** 10:00 - 14:00
+
+**Presence:** Oguz, Simon, Jakub, Cuheyman
+
+**What was made?:** The group continued to work with the report.
+
+**Until next time:** 
+
+**Next time:** 
+
+
+******
+
 # Week 21 - 25. May
 
 **Place:** Ø4-700C-2
