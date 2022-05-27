@@ -1,6 +1,7 @@
 # Week 21 - 26. May
 
 **Place:** Discord
+
 **Point in time:** 10:00 - 14:00
 
 **Presence:** Oguz, Simon, Jakub, Cuheyman, Ibrahim
