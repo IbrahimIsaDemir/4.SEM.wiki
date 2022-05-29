@@ -1,3 +1,57 @@
+# Week 21 - 29. May
+
+**Place:** Discord
+
+**Point in time:** 08:00 - 10:30
+
+**Presence:** Oguz, Simon, Jakub, Cuheyman, Ibrahim
+
+**What was made?:** The group finished the report with some finising touches. Delivered the report and code.
+
+**Until next time:** 
+
+**Next time:** 
+
+
+******
+
+
+# Week 21 - 28. May
+
+**Place:** Discord
+
+**Point in time:** 13:30 - 18:00
+
+**Presence:** Oguz, Simon, Jakub, Cuheyman, Ibrahim
+
+**What was made?:** The group continued to work with the report.
+
+**Until next time:** 
+
+**Next time:** 
+
+
+******
+
+
+# Week 21 - 27. May
+
+**Place:** Discord
+
+**Point in time:** 10:00 - 14:00
+
+**Presence:** Oguz, Simon, Jakub, Cuheyman, Ibrahim
+
+**What was made?:** The group continued to work with the report.
+
+**Until next time:** 
+
+**Next time:** 
+
+
+******
+
+
 # Week 21 - 26. May
 
 **Place:** Discord
